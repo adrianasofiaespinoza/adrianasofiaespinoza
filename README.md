@@ -11,12 +11,13 @@ building a server for data collection and visualization.
 
 ## Tech stack
 
-- **Languages:** Python, JavaScript, TypeScript, SQL, C, C++
-- **Frontend:** React, Next.js, Vite, Tailwind CSS
-- **Backend:** FastAPI, Flask, Node.js, SQLAlchemy, REST APIs, JWT authentication
-- **Data:** PostgreSQL, Pandas, NumPy
-- **AI:** AI agents, AI model integration
-- **DevOps & tools:** Git, GitHub Actions (CI/CD), Docker, Caddy, Linux, pytest
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,react,nextjs,vite,tailwind,fastapi,flask,nodejs,postgres,git,githubactions,docker,linux" alt="Python, JavaScript, TypeScript, C, C++, React, Next.js, Vite, Tailwind CSS, FastAPI, Flask, Node.js, PostgreSQL, Git, GitHub Actions, Docker, Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" title="SQLAlchemy" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" height="48" />
+</p>
 
 ## Featured projects
 
