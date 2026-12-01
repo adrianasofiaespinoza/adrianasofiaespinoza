@@ -12,7 +12,9 @@ building a server for data collection and visualization.
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,react,nextjs,vite,tailwind,fastapi,flask,nodejs,postgres,git,githubactions,docker,linux" alt="Python, JavaScript, TypeScript, C, C++, React, Next.js, Vite, Tailwind CSS, FastAPI, Flask, Node.js, PostgreSQL, Git, GitHub Actions, Docker, Linux" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,react,nextjs,vite,tailwind,fastapi,flask" alt="Python, JavaScript, TypeScript, C, C++, React, Next.js, Vite, Tailwind CSS, FastAPI, Flask" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,git,githubactions,docker,linux" alt="Node.js, PostgreSQL, Git, GitHub Actions, Docker, Linux" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" title="SQLAlchemy" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" height="48" />
