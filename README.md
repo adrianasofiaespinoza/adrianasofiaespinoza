@@ -25,11 +25,12 @@ building a server for data collection and visualization.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Aroma Cacao](https://github.com/adrianasofiaespinoza/Proyecto_Aroma_Cacao) | Inventory management system for the maintenance department of an Ecuadorian cocoa exporter: stock levels, authorized movements, low-stock alerts and role-based access. Team project, in development. | React, FastAPI, PostgreSQL, Docker, GitHub Actions |
+| Aroma Cacao | Inventory management system for the maintenance department of an Ecuadorian cocoa exporter: stock levels, authorized movements, low-stock alerts and role-based access. Team project (private repository). | React, FastAPI, PostgreSQL, Docker, GitHub Actions |
 | [PhysioCare](https://physiocare-hk8u.onrender.com) | Management system for physiotherapy clinics: patients, staff, treatment plans with automatic appointment scheduling, therapy sessions and billing. ([code](https://github.com/adrianasofiaespinoza/PhysioCare)) | React, TypeScript, Flask, SQLAlchemy, Docker |
 | [LLM False Assurance](https://github.com/adrianasofiaespinoza/llm-false-assurance) | Research experiment: can we trust an LLM when it claims to have fixed a vulnerability? Measures false assurance in LLM-based repair of real Python CVEs. | Python, Docker, LLM APIs |
 | [Strong Gait](https://stronggait.com) | Website for a home physiotherapy service in Quito, built for a real client and live in production. | HTML, Tailwind CSS, JavaScript, Cloudflare |
 | [Ask Your Store Data](https://github.com/adrianasofiaespinoza/ask-your-store-data) | AI agent that answers business questions in English or Spanish about a retail dataset: writes and runs SQL, explains terms with RAG and builds reports, with local LLMs. Team project. | Python, LangGraph, LangChain, Ollama |
+| [Banana Quality Classifier](https://banana-quality-classifier.streamlit.app/) | Predicts the quality class of a banana tier from its color and size with k-NN and Random Forest, with an interactive Streamlit demo. ([code](https://github.com/adrianasofiaespinoza/banana-quality-classifier)) | Python, scikit-learn, pandas, Streamlit |
 
 More of my work is on my [portfolio](https://portafolio-phi-umber-76.vercel.app/).
 
