@@ -30,7 +30,7 @@ building a server for data collection and visualization.
 | [LLM False Assurance](https://github.com/adrianasofiaespinoza/Proyecto_IA) | Research experiment: can we trust an LLM when it claims to have fixed a vulnerability? Measures false assurance in LLM-based repair of real Python CVEs. | Python, Docker, LLM APIs |
 | [SAFE-PLACES](https://github.com/adrianasofiaespinoza/SAFE-PLACES) | Real-time urban safety map: clusters community reports with K-Means into safe, moderate and dangerous zones. **3rd place, Samsung Innovation Campus Hackathon 2025.** | Python, scikit-learn, Flask, Folium |
 | [Strong Gait](https://stronggait.com) | Website for a home physiotherapy service in Quito, built for a real client and live in production. | HTML, Tailwind CSS, JavaScript, Cloudflare |
-| [Q-learning & DQN](https://github.com/adrianasofiaespinoza/proyecto_agentesinteligentes) | Reinforcement learning study comparing tabular Q-learning, DQN and Double DQN on CartPole and LunarLander, with DQN implemented from scratch and a written report. Team project. | Python, PyTorch, Gymnasium |
+| [Ask Your Store Data](https://github.com/adrianasofiaespinoza/ask-your-store-data) | AI agent that answers business questions in English or Spanish about a retail dataset: writes and runs SQL, explains terms with RAG and builds reports, with local LLMs. Team project. | Python, LangGraph, LangChain, Ollama |
 
 More of my work is on my [portfolio](https://portafolio-phi-umber-76.vercel.app/).
 
